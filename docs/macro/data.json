@@ -1,40 +1,40 @@
 {
   "live": {
-    "updated": "2026-11-28T03:53:35+00:00",
+    "updated": "2026-12-01T00:02:56+00:00",
     "market": {
       "SP500": {
         "label": "S&P 500",
-        "value": 7182.78,
+        "value": 7297.49,
         "unit": "",
         "note": "last close",
-        "changePct": -0.25,
+        "changePct": 1.6,
         "fiftyTwoWeekHigh": 7818.93,
         "fiftyTwoWeekLow": 6343.72,
-        "asOf": "2026-11-25",
+        "asOf": "2026-11-27",
         "source": "FRED SP500",
         "sourceUrl": "https://fred.stlouisfed.org/series/SP500"
       },
       "NASDAQCOM": {
         "label": "Nasdaq",
-        "value": 23585.8,
+        "value": 24129.5,
         "unit": "",
         "note": "last close",
-        "changePct": -0.62,
+        "changePct": 2.31,
         "fiftyTwoWeekHigh": 27599.89,
         "fiftyTwoWeekLow": 20794.64,
-        "asOf": "2026-11-25",
+        "asOf": "2026-11-27",
         "source": "FRED NASDAQCOM",
         "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQCOM"
       },
       "VIXCLS": {
         "label": "VIX",
-        "value": 26.8,
+        "value": 23.81,
         "unit": "",
         "note": "last close",
-        "changePct": -5.27,
+        "changePct": -11.16,
         "fiftyTwoWeekHigh": 35.89,
         "fiftyTwoWeekLow": 13.47,
-        "asOf": "2026-11-26",
+        "asOf": "2026-11-27",
         "source": "FRED VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
       },
@@ -60,19 +60,19 @@
         "changePct": 0.0,
         "fiftyTwoWeekHigh": 3.89,
         "fiftyTwoWeekLow": 3.62,
-        "asOf": "2026-11-26",
+        "asOf": "2026-11-27",
         "source": "FRED DFF",
         "sourceUrl": "https://fred.stlouisfed.org/series/DFF"
       },
       "DGS10": {
         "label": "10-year Treasury",
-        "value": 4.85,
+        "value": 4.94,
         "unit": "%",
         "note": "last close",
-        "changePct": -1.22,
+        "changePct": 1.86,
         "fiftyTwoWeekHigh": 5.31,
         "fiftyTwoWeekLow": 3.97,
-        "asOf": "2026-11-25",
+        "asOf": "2026-11-27",
         "source": "FRED DGS10",
         "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
       },
@@ -88,13 +88,13 @@
       },
       "T10Y2Y": {
         "label": "10Y-2Y spread",
-        "value": 0.25,
+        "value": 0.19,
         "unit": "pp",
         "note": "last close",
         "changePct": null,
         "fiftyTwoWeekHigh": 0.74,
-        "fiftyTwoWeekLow": 0.2,
-        "asOf": "2026-11-27",
+        "fiftyTwoWeekLow": 0.19,
+        "asOf": "2026-11-30",
         "source": "FRED T10Y2Y",
         "sourceUrl": "https://fred.stlouisfed.org/series/T10Y2Y"
       }
