@@ -176,8 +176,8 @@
       },
       "description": "Designs GPUs and AI chips that power most large-scale AI training and data centers.",
       "valuation": {
-        "market_cap": 3683203000000.0,
-        "pe_ttm": 19.1,
+        "market_cap": 3817801500000.0,
+        "pe_ttm": 19.8,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
@@ -484,8 +484,8 @@
       },
       "description": "Makes the iPhone, Mac, and services like the App Store and iCloud.",
       "valuation": {
-        "market_cap": 5137416980640.0,
-        "pe_ttm": 38.9,
+        "market_cap": 5095636957390.0,
+        "pe_ttm": 38.6,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
@@ -731,8 +731,8 @@
       },
       "description": "Software and cloud giant \u2014 Windows, Office, and Azure cloud computing.",
       "valuation": {
-        "market_cap": 3619801993843.0,
-        "pe_ttm": 25.4,
+        "market_cap": 3556998666517.0,
+        "pe_ttm": 24.9,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
@@ -904,8 +904,8 @@
       },
       "description": "Builds and launches rockets and satellites, including Starlink. IPO'd June 2026.",
       "valuation": {
-        "market_cap": 1873009313618.0,
-        "pe_ttm": 1040.0,
+        "market_cap": 1900058718208.0,
+        "pe_ttm": 1055.0,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
@@ -1080,9 +1080,9 @@
       },
       "description": "Makes memory and storage chips (DRAM and NAND) for computers, phones, and data centers.",
       "valuation": {
-        "market_cap": 789095579122.0,
-        "pe_ttm": 9.3,
-        "ev_ebitda_ttm": 6.9
+        "market_cap": 800287138827.0,
+        "pe_ttm": 9.4,
+        "ev_ebitda_ttm": 7.0
       },
       "annual_returns": [
         {
@@ -1350,7 +1350,7 @@
       },
       "description": "Makes NAND flash storage and memory cards. Spun off from Western Digital in 2025.",
       "valuation": {
-        "market_cap": 114068276004.0,
+        "market_cap": 114345270988.0,
         "pe_ttm": 5.9,
         "ev_ebitda_ttm": null
       },
@@ -1539,8 +1539,8 @@
       },
       "description": "Makes hard drives and storage systems, mainly for data centers.",
       "valuation": {
-        "market_cap": 121653827158.0,
-        "pe_ttm": 12.1,
+        "market_cap": 120565781712.0,
+        "pe_ttm": 12.0,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
@@ -1766,7 +1766,7 @@
       },
       "description": "Makes hard drives, mainly for data centers and cloud storage providers.",
       "valuation": {
-        "market_cap": 130847536519.0,
+        "market_cap": 130837206269.0,
         "pe_ttm": 29.8,
         "ev_ebitda_ttm": null
       },
