@@ -1,40 +1,40 @@
 {
   "live": {
-    "updated": "2026-12-01T00:02:56+00:00",
+    "updated": "2026-12-02T08:58:15+00:00",
     "market": {
       "SP500": {
         "label": "S&P 500",
-        "value": 7297.49,
+        "value": 7344.73,
         "unit": "",
         "note": "last close",
-        "changePct": 1.6,
+        "changePct": 0.65,
         "fiftyTwoWeekHigh": 7818.93,
         "fiftyTwoWeekLow": 6343.72,
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "source": "FRED SP500",
         "sourceUrl": "https://fred.stlouisfed.org/series/SP500"
       },
       "NASDAQCOM": {
         "label": "Nasdaq",
-        "value": 24129.5,
+        "value": 24800.05,
         "unit": "",
         "note": "last close",
-        "changePct": 2.31,
+        "changePct": 1.31,
         "fiftyTwoWeekHigh": 27599.89,
         "fiftyTwoWeekLow": 20794.64,
-        "asOf": "2026-11-27",
+        "asOf": "2026-12-01",
         "source": "FRED NASDAQCOM",
         "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQCOM"
       },
       "VIXCLS": {
         "label": "VIX",
-        "value": 23.81,
+        "value": 21.96,
         "unit": "",
         "note": "last close",
-        "changePct": -11.16,
+        "changePct": -7.77,
         "fiftyTwoWeekHigh": 35.89,
         "fiftyTwoWeekLow": 13.47,
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "source": "FRED VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
       },
@@ -54,25 +54,25 @@
     "macro": {
       "DFF": {
         "label": "Fed funds rate",
-        "value": 3.88,
+        "value": 3.89,
         "unit": "%",
         "note": "last close",
-        "changePct": 0.0,
+        "changePct": 0.26,
         "fiftyTwoWeekHigh": 3.89,
         "fiftyTwoWeekLow": 3.62,
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "source": "FRED DFF",
         "sourceUrl": "https://fred.stlouisfed.org/series/DFF"
       },
       "DGS10": {
         "label": "10-year Treasury",
-        "value": 4.94,
+        "value": 4.93,
         "unit": "%",
         "note": "last close",
-        "changePct": 1.86,
+        "changePct": -0.2,
         "fiftyTwoWeekHigh": 5.31,
         "fiftyTwoWeekLow": 3.97,
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "source": "FRED DGS10",
         "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
       },
@@ -510,22 +510,6 @@
     ]
   },
   "pending_deals": [
-    {
-      "ticker": "NVDA",
-      "headline": "Nvidia rockets 30%: These beaten down ASX AI shares could be buys too",
-      "url": "https://www.fool.com.au/2026/11/24/nvidia-rockets-30-these-beaten-down-asx-ai-shares-could-be-buys-too/",
-      "source": "Motley Fool Australia",
-      "publishedAt": "2026-11-23T21:05:41Z",
-      "detectedAt": "2026-11-24T21:09:39+00:00"
-    },
-    {
-      "ticker": "MSFT",
-      "headline": "Microsoft Retires \u201cTo Do\u201d App",
-      "url": "https://mjtsai.com/blog/2026/11/23/microsoft-retires-to-do-app/",
-      "source": "Mjtsai.com",
-      "publishedAt": "2026-11-23T19:56:06Z",
-      "detectedAt": "2026-11-24T21:09:39+00:00"
-    },
     {
       "ticker": "MSFT",
       "headline": "Japan\u2019s JERA is in talks with Amazon, Microsoft and Google over the AI power crunch",
