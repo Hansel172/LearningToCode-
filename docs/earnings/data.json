@@ -176,8 +176,8 @@
       },
       "description": "Designs GPUs and AI chips that power most large-scale AI training and data centers.",
       "valuation": {
-        "market_cap": 3609939000000.0,
-        "pe_ttm": 18.7,
+        "market_cap": 3626327000000.0,
+        "pe_ttm": 18.8,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
@@ -484,8 +484,8 @@
       },
       "description": "Makes the iPhone, Mac, and services like the App Store and iCloud.",
       "valuation": {
-        "market_cap": 5029181289104.0,
-        "pe_ttm": 38.0,
+        "market_cap": 5039252091230.0,
+        "pe_ttm": 38.1,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
@@ -731,8 +731,8 @@
       },
       "description": "Software and cloud giant \u2014 Windows, Office, and Azure cloud computing.",
       "valuation": {
-        "market_cap": 3473082668079.0,
-        "pe_ttm": 24.4,
+        "market_cap": 3468552689403.0,
+        "pe_ttm": 24.3,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
@@ -904,8 +904,8 @@
       },
       "description": "Builds and launches rockets and satellites, including Starlink. IPO'd June 2026.",
       "valuation": {
-        "market_cap": 1898768517155.0,
-        "pe_ttm": 1054.3,
+        "market_cap": 1883557725801.0,
+        "pe_ttm": 1045.8,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
@@ -1080,7 +1080,7 @@
       },
       "description": "Makes memory and storage chips (DRAM and NAND) for computers, phones, and data centers.",
       "valuation": {
-        "market_cap": 862123904444.0,
+        "market_cap": 861795407246.0,
         "pe_ttm": 10.1,
         "ev_ebitda_ttm": 7.6
       },
@@ -1143,7 +1143,7 @@
       ],
       "next_earnings": {
         "date": "2026-12-17",
-        "days_until": 14
+        "days_until": 13
       },
       "story": "Micron had a strong quarter: revenue climbed 30.8% and net income rose 33.5%, while profitability also improved as gross margin expanded from 84.6% to 86.8%. The company's financial position got healthier too, with cash on hand up 53.4% and debt cut by 68.4%. This marks the sixth straight quarter of both revenue growth and margin expansion, suggesting the memory and storage chip business has been on a sustained upswing rather than a one-time bounce.",
       "company_story": [
@@ -1354,7 +1354,7 @@
       },
       "description": "Makes NAND flash storage and memory cards. Spun off from Western Digital in 2025.",
       "valuation": {
-        "market_cap": 130109525506.0,
+        "market_cap": 129558865112.0,
         "pe_ttm": 6.7,
         "ev_ebitda_ttm": null
       },
@@ -1543,8 +1543,8 @@
       },
       "description": "Makes hard drives and storage systems, mainly for data centers.",
       "valuation": {
-        "market_cap": 124589756854.0,
-        "pe_ttm": 12.4,
+        "market_cap": 123444327651.0,
+        "pe_ttm": 12.3,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
@@ -1770,8 +1770,8 @@
       },
       "description": "Makes hard drives, mainly for data centers and cloud storage providers.",
       "valuation": {
-        "market_cap": 134630588815.0,
-        "pe_ttm": 30.6,
+        "market_cap": 133549470772.0,
+        "pe_ttm": 30.4,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
