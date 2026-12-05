@@ -1,6 +1,6 @@
 {
   "live": {
-    "updated": "2026-12-04T19:42:14+00:00",
+    "updated": "2026-12-05T03:37:53+00:00",
     "market": {
       "SP500": {
         "label": "S&P 500",
@@ -60,19 +60,19 @@
         "changePct": 0.0,
         "fiftyTwoWeekHigh": 3.89,
         "fiftyTwoWeekLow": 3.62,
-        "asOf": "2026-12-02",
+        "asOf": "2026-12-03",
         "source": "FRED DFF",
         "sourceUrl": "https://fred.stlouisfed.org/series/DFF"
       },
       "DGS10": {
         "label": "10-year Treasury",
-        "value": 5.07,
+        "value": 5.08,
         "unit": "%",
         "note": "last close",
         "changePct": 0.2,
         "fiftyTwoWeekHigh": 5.31,
         "fiftyTwoWeekLow": 3.97,
-        "asOf": "2026-12-02",
+        "asOf": "2026-12-03",
         "source": "FRED DGS10",
         "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
       },
@@ -94,7 +94,7 @@
         "changePct": null,
         "fiftyTwoWeekHigh": 0.74,
         "fiftyTwoWeekLow": 0.19,
-        "asOf": "2026-12-03",
+        "asOf": "2026-12-04",
         "source": "FRED T10Y2Y",
         "sourceUrl": "https://fred.stlouisfed.org/series/T10Y2Y"
       }
