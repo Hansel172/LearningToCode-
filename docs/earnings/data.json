@@ -3,55 +3,44 @@
     {
       "ticker": "NVDA",
       "insufficient_data": false,
-      "period_end": "2026-07-26",
-      "compared_to": "2026-04-26",
+      "period_end": "2026-10-25",
+      "compared_to": "2026-07-26",
       "gap_days": 91,
       "is_quarterly_comparison": true,
       "good": [
         {
           "metric": "Revenue growth",
-          "change_pct": 17.9
+          "change_pct": 20.4
         },
         {
           "metric": "Net income",
-          "change_pct": 2.3
+          "change_pct": 9.4
         },
         {
           "metric": "EPS (diluted)",
-          "change_pct": 2.9
+          "change_pct": 9.8
         },
         {
           "metric": "Cash on hand",
-          "change_pct": 69.5
+          "change_pct": 29.6
+        },
+        {
+          "metric": "Debt",
+          "change_pct": -3.0
         }
       ],
       "bad": [
         {
           "metric": "Gross margin",
-          "change_pts": 0.0,
-          "from_pct": 74.93,
-          "to_pct": 74.98
+          "change_pts": -0.2,
+          "from_pct": 74.98,
+          "to_pct": 74.82
         }
       ],
-      "ugly": [
-        {
-          "metric": "Debt",
-          "change_pct": 293.9
-        }
-      ],
-      "red_flags": [
-        {
-          "flag": "Debt load increased significantly",
-          "severity": "medium",
-          "detail": "Total debt rose 293.9% quarter over quarter. Not automatically bad \u2014 could be funding growth \u2014 but worth knowing what the new debt is for."
-        }
-      ],
+      "ugly": [],
+      "red_flags": [],
       "trend": {
         "revenue_points": [
-          {
-            "period_end": "2023-10-29",
-            "revenue": 18120000000
-          },
           {
             "period_end": "2024-01-28",
             "revenue": 22103000000
@@ -95,11 +84,21 @@
           {
             "period_end": "2026-07-26",
             "revenue": 96221000000
+          },
+          {
+            "period_end": "2026-10-25",
+            "revenue": 115844000000
           }
         ],
         "revenue_growth_streak": 11,
-        "margin_expansion_streak": 1,
+        "margin_expansion_streak": 0,
         "quarters_table": [
+          {
+            "period_end": "2026-10-25",
+            "revenue": 115844000000,
+            "gross_margin_pct": 74.82,
+            "eps_diluted": 2.7
+          },
           {
             "period_end": "2026-07-26",
             "revenue": 96221000000,
@@ -165,25 +164,19 @@
             "revenue": 22103000000,
             "gross_margin_pct": 75.97,
             "eps_diluted": null
-          },
-          {
-            "period_end": "2023-10-29",
-            "revenue": 18120000000,
-            "gross_margin_pct": 73.95,
-            "eps_diluted": 0.37
           }
         ]
       },
       "description": "Designs GPUs and AI chips that power most large-scale AI training and data centers.",
       "valuation": {
-        "market_cap": 3098296000000.0,
-        "pe_ttm": 16.1,
+        "market_cap": 3189153000000.0,
+        "pe_ttm": 14.1,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
         {
           "year": 2016,
-          "return_pct": 14.2,
+          "return_pct": 16.2,
           "note": "partial year"
         },
         {
@@ -233,69 +226,25 @@
         },
         {
           "year": 2026,
-          "return_pct": -30.4,
+          "return_pct": -28.8,
           "note": "year to date"
         }
       ],
-      "story": "Nvidia grew revenue by 17.9% this quarter, extending its streak to 11 straight quarters of growth, while net income and EPS each edged up modestly (around 2-3%). Cash on hand jumped nearly 70%, giving the company a much larger cushion, though this coincided with debt nearly quadrupling (up 293.9%) \u2014 a sharp shift worth watching to understand what the borrowed money is funding. Gross margin held essentially flat at 75%, showing that profitability per dollar of sales stayed steady even as the top line surged.",
-      "company_story": [
-        {
-          "n": 1,
-          "label": "What it does",
-          "answer": "NVIDIA designs GPUs and AI accelerator chips (plus the CUDA software stack and networking gear) and sells them to companies that build and run AI systems, essentially selling the \"picks and shovels\" of the AI computing buildout rather than running AI applications itself."
-        },
-        {
-          "n": 2,
-          "label": "Who its customers are",
-          "answer": "Its customers are cloud providers (Microsoft, Google, Amazon, Oracle), AI labs (OpenAI, Anthropic), large enterprises building AI infrastructure, and to a lesser extent gaming PC makers and automotive/robotics companies."
-        },
-        {
-          "n": 3,
-          "label": "Competitive edge",
-          "answer": "The moat is the combination of raw chip performance, the CUDA software ecosystem that developers have built on for over a decade, and full-stack integration (chips, networking, systems, software) that makes switching to competitors costly and technically risky."
-        },
-        {
-          "n": 4,
-          "label": "Leadership",
-          "answer": "Jensen Huang, co-founder and CEO since 1993, still leads the company \u2014 this is from general knowledge and could be out of date if there's been a very recent change."
-        },
-        {
-          "n": 5,
-          "label": "Insider ownership",
-          "answer": "Requires manual research \u2014 there's no free, keyless, reliable source for insider ownership percentage. Check the company's most recent DEF 14A proxy statement on SEC EDGAR (the \"Security Ownership of Certain Beneficial Owners and Management\" table) for the real number."
-        },
-        {
-          "n": 6,
-          "label": "Growth potential",
-          "answer": "Growth potential is tied to continued buildout of AI data center infrastructure, expansion into new markets like robotics, autonomous vehicles, and enterprise AI software, and international demand, though the pace of the last few years' growth is unlikely to be sustained indefinitely."
-        },
-        {
-          "n": 7,
-          "label": "Risks",
-          "answer": "Key risks include customer concentration (a handful of hyperscalers drive a large share of revenue), competition from custom chips built by those same customers (Google TPUs, Amazon Trainium), export restrictions on China sales, potential AI capital spending slowdown, and the recent sharp increase in debt whose purpose isn't yet clear."
-        },
-        {
-          "n": 8,
-          "label": "What you're paying",
-          "answer": "The business trades at a trailing P/E of 26.5; EV/EBITDA is not available due to missing or negative EBITDA data."
-        },
-        {
-          "n": 9,
-          "label": "Market cap today",
-          "answer": "$5.11T, from Nasdaq's public quote data \u2014 the market's price on the whole business, not a per-share number."
-        },
-        {
-          "n": 10,
-          "label": "The 5-10 year case",
-          "answer": "A materially higher market cap in five to ten years would require AI infrastructure spending to keep growing for years, NVIDIA to maintain its technological lead over custom silicon and rival GPU makers, and margins to hold up despite customers' efforts to reduce dependence on it; a stagnant or lower valuation could result if any of those falter or if AI capex growth simply matures like past computing cycles."
-        },
-        {
-          "n": 11,
-          "label": "Risk / reward",
-          "answer": "If the AI buildout continues and NVIDIA holds its position, the business could be worth substantially more than today given how early large-scale AI infrastructure spending may still be; if growth slows sharply, customers succeed in shifting to in-house chips, or the current spending proves to be overbuilt capacity, the business's earnings power and valuation could contract significantly, and at a $5.11T starting size even modest percentage disappointments represent enormous dollar amounts."
-        }
-      ],
       "position_history": [
+        {
+          "date": "2026-12-10",
+          "period_end": "2026-10-25",
+          "compared_to": "2026-07-26",
+          "consensus_line": "not available this quarter",
+          "key_metric": "",
+          "good": "Revenue growth: +20.4%; Net income: +9.4%; EPS (diluted): +9.8%",
+          "bad": "Gross margin: -0.2 points (75.0% -> 74.8%)",
+          "ugly": "nothing stood out",
+          "guidance_note": "Not available \u2014 SEC filings and Nasdaq's calendar don't carry forward-looking statements; would need an earnings-call transcript or press-release source to add this.",
+          "position_note": "",
+          "verdict": "Improving",
+          "verdict_reason": "revenue growth streak at 11"
+        },
         {
           "date": "2026-09-14",
           "period_end": "2026-07-26",
@@ -484,14 +433,14 @@
       },
       "description": "Makes the iPhone, Mac, and services like the App Store and iCloud.",
       "valuation": {
-        "market_cap": 5123011228623.0,
-        "pe_ttm": 38.8,
+        "market_cap": 5054002255960.0,
+        "pe_ttm": 38.2,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
         {
           "year": 2016,
-          "return_pct": 3.3,
+          "return_pct": 1.6,
           "note": "partial year"
         },
         {
@@ -541,7 +490,7 @@
         },
         {
           "year": 2026,
-          "return_pct": 30.2,
+          "return_pct": 29.6,
           "note": "year to date"
         }
       ],
@@ -731,14 +680,14 @@
       },
       "description": "Software and cloud giant \u2014 Windows, Office, and Azure cloud computing.",
       "valuation": {
-        "market_cap": 3508728401929.0,
-        "pe_ttm": 24.6,
+        "market_cap": 3366962347931.0,
+        "pe_ttm": 23.6,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
         {
           "year": 2016,
-          "return_pct": 1.9,
+          "return_pct": 0.3,
           "note": "partial year"
         },
         {
@@ -788,7 +737,7 @@
         },
         {
           "year": 2026,
-          "return_pct": -1.4,
+          "return_pct": -5.3,
           "note": "year to date"
         }
       ],
@@ -904,14 +853,14 @@
       },
       "description": "Builds and launches rockets and satellites, including Starlink. IPO'd June 2026.",
       "valuation": {
-        "market_cap": 1795959864878.0,
-        "pe_ttm": 997.2,
+        "market_cap": 1873514529188.0,
+        "pe_ttm": 1040.3,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
         {
           "year": 2026,
-          "return_pct": -16.0,
+          "return_pct": -14.3,
           "note": "year to date"
         }
       ]
@@ -1080,14 +1029,14 @@
       },
       "description": "Makes memory and storage chips (DRAM and NAND) for computers, phones, and data centers.",
       "valuation": {
-        "market_cap": 739888964386.0,
-        "pe_ttm": 8.7,
-        "ev_ebitda_ttm": 6.5
+        "market_cap": 810799049157.0,
+        "pe_ttm": 9.5,
+        "ev_ebitda_ttm": 7.1
       },
       "annual_returns": [
         {
           "year": 2016,
-          "return_pct": 6.1,
+          "return_pct": 6.9,
           "note": "partial year"
         },
         {
@@ -1137,13 +1086,13 @@
         },
         {
           "year": 2026,
-          "return_pct": 133.1,
+          "return_pct": 159.0,
           "note": "year to date"
         }
       ],
       "next_earnings": {
         "date": "2026-12-17",
-        "days_until": 8
+        "days_until": 7
       },
       "story": "Micron had a strong quarter: revenue climbed 30.8% and net income rose 33.5%, while profitability also improved as gross margin expanded from 84.6% to 86.8%. The company's financial position got healthier too, with cash on hand up 53.4% and debt cut by 68.4%. This marks the sixth straight quarter of both revenue growth and margin expansion, suggesting the memory and storage chip business has been on a sustained upswing rather than a one-time bounce.",
       "company_story": [
@@ -1354,8 +1303,8 @@
       },
       "description": "Makes NAND flash storage and memory cards. Spun off from Western Digital in 2025.",
       "valuation": {
-        "market_cap": 110477842179.0,
-        "pe_ttm": 5.7,
+        "market_cap": 115254500940.0,
+        "pe_ttm": 5.9,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
@@ -1366,7 +1315,7 @@
         },
         {
           "year": 2026,
-          "return_pct": 202.0,
+          "return_pct": 214.8,
           "note": "year to date"
         }
       ]
@@ -1543,14 +1492,14 @@
       },
       "description": "Makes hard drives and storage systems, mainly for data centers.",
       "valuation": {
-        "market_cap": 109530731742.0,
-        "pe_ttm": 10.9,
+        "market_cap": 113382518180.0,
+        "pe_ttm": 11.3,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
         {
           "year": 2016,
-          "return_pct": -0.4,
+          "return_pct": 0.4,
           "note": "partial year"
         },
         {
@@ -1600,7 +1549,7 @@
         },
         {
           "year": 2026,
-          "return_pct": 73.3,
+          "return_pct": 82.9,
           "note": "year to date"
         }
       ]
@@ -1770,14 +1719,14 @@
       },
       "description": "Makes hard drives, mainly for data centers and cloud storage providers.",
       "valuation": {
-        "market_cap": 115336092384.0,
-        "pe_ttm": 26.2,
+        "market_cap": 118791377328.0,
+        "pe_ttm": 27.0,
         "ev_ebitda_ttm": null
       },
       "annual_returns": [
         {
           "year": 2016,
-          "return_pct": -2.7,
+          "return_pct": -3.1,
           "note": "partial year"
         },
         {
@@ -1827,7 +1776,7 @@
         },
         {
           "year": 2026,
-          "return_pct": 86.6,
+          "return_pct": 95.3,
           "note": "year to date"
         }
       ]
