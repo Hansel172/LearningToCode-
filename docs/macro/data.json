@@ -1,52 +1,52 @@
 {
   "live": {
-    "updated": "2026-12-08T22:22:09+00:00",
+    "updated": "2026-12-10T01:28:47+00:00",
     "market": {
       "SP500": {
         "label": "S&P 500",
-        "value": 7222.54,
+        "value": 7257.08,
         "unit": "",
         "note": "last close",
-        "changePct": -1.02,
+        "changePct": 0.48,
         "fiftyTwoWeekHigh": 7818.93,
         "fiftyTwoWeekLow": 6343.72,
-        "asOf": "2026-12-07",
+        "asOf": "2026-12-08",
         "source": "FRED SP500",
         "sourceUrl": "https://fred.stlouisfed.org/series/SP500"
       },
       "NASDAQCOM": {
         "label": "Nasdaq",
-        "value": 23826.04,
+        "value": 24026.1,
         "unit": "",
         "note": "last close",
-        "changePct": -1.49,
+        "changePct": 0.84,
         "fiftyTwoWeekHigh": 27599.89,
         "fiftyTwoWeekLow": 20794.64,
-        "asOf": "2026-12-07",
+        "asOf": "2026-12-08",
         "source": "FRED NASDAQCOM",
         "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQCOM"
       },
       "VIXCLS": {
         "label": "VIX",
-        "value": 23.26,
+        "value": 21.83,
         "unit": "",
         "note": "last close",
-        "changePct": 7.34,
+        "changePct": -6.15,
         "fiftyTwoWeekHigh": 35.89,
         "fiftyTwoWeekLow": 13.47,
-        "asOf": "2026-12-07",
+        "asOf": "2026-12-08",
         "source": "FRED VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
       },
       "DCOILWTICO": {
         "label": "WTI Crude",
-        "value": 86.72,
+        "value": 84.21,
         "unit": "",
         "note": "last close",
-        "changePct": 4.77,
+        "changePct": 0.75,
         "fiftyTwoWeekHigh": 114.58,
         "fiftyTwoWeekLow": 55.44,
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-08",
         "source": "FRED DCOILWTICO",
         "sourceUrl": "https://fred.stlouisfed.org/series/DCOILWTICO"
       }
@@ -60,7 +60,7 @@
         "changePct": 0.0,
         "fiftyTwoWeekHigh": 3.89,
         "fiftyTwoWeekLow": 3.62,
-        "asOf": "2026-12-07",
+        "asOf": "2026-12-08",
         "source": "FRED DFF",
         "sourceUrl": "https://fred.stlouisfed.org/series/DFF"
       },
@@ -72,7 +72,7 @@
         "changePct": 0.0,
         "fiftyTwoWeekHigh": 5.31,
         "fiftyTwoWeekLow": 3.97,
-        "asOf": "2026-12-07",
+        "asOf": "2026-12-08",
         "source": "FRED DGS10",
         "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
       },
@@ -88,13 +88,13 @@
       },
       "T10Y2Y": {
         "label": "10Y-2Y spread",
-        "value": 0.18,
+        "value": 0.14,
         "unit": "pp",
         "note": "last close",
         "changePct": null,
         "fiftyTwoWeekHigh": 0.74,
-        "fiftyTwoWeekLow": 0.18,
-        "asOf": "2026-12-08",
+        "fiftyTwoWeekLow": 0.14,
+        "asOf": "2026-12-09",
         "source": "FRED T10Y2Y",
         "sourceUrl": "https://fred.stlouisfed.org/series/T10Y2Y"
       }
