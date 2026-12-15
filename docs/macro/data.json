@@ -1,6 +1,6 @@
 {
   "live": {
-    "updated": "2026-12-12T04:11:42+00:00",
+    "updated": "2026-12-15T08:39:03+00:00",
     "market": {
       "SP500": {
         "label": "S&P 500",
@@ -16,25 +16,25 @@
       },
       "NASDAQCOM": {
         "label": "Nasdaq",
-        "value": 23334.34,
+        "value": 23308.75,
         "unit": "",
         "note": "last close",
-        "changePct": -3.03,
+        "changePct": -1.18,
         "fiftyTwoWeekHigh": 27599.89,
         "fiftyTwoWeekLow": 20794.64,
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-14",
         "source": "FRED NASDAQCOM",
         "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQCOM"
       },
       "VIXCLS": {
         "label": "VIX",
-        "value": 26.23,
+        "value": 23.25,
         "unit": "",
         "note": "last close",
-        "changePct": 26.53,
+        "changePct": -11.36,
         "fiftyTwoWeekHigh": 35.89,
         "fiftyTwoWeekLow": 13.47,
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "source": "FRED VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
       },
@@ -57,22 +57,22 @@
         "value": 4.14,
         "unit": "%",
         "note": "last close",
-        "changePct": 6.43,
+        "changePct": 0.0,
         "fiftyTwoWeekHigh": 4.14,
         "fiftyTwoWeekLow": 3.62,
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "source": "FRED DFF",
         "sourceUrl": "https://fred.stlouisfed.org/series/DFF"
       },
       "DGS10": {
         "label": "10-year Treasury",
-        "value": 4.93,
+        "value": 4.88,
         "unit": "%",
         "note": "last close",
-        "changePct": 0.2,
+        "changePct": -1.01,
         "fiftyTwoWeekHigh": 5.31,
         "fiftyTwoWeekLow": 3.97,
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "source": "FRED DGS10",
         "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
       },
@@ -104,7 +104,7 @@
         "changePct": null,
         "fiftyTwoWeekHigh": 0.74,
         "fiftyTwoWeekLow": 0.14,
-        "asOf": "2026-12-11",
+        "asOf": "2026-12-14",
         "source": "FRED T10Y2Y",
         "sourceUrl": "https://fred.stlouisfed.org/series/T10Y2Y"
       }
