@@ -1,6 +1,6 @@
 {
   "live": {
-    "updated": "2026-12-16T05:02:26+00:00",
+    "updated": "2026-12-16T20:17:11+00:00",
     "market": {
       "SP500": {
         "label": "S&P 500",
@@ -28,13 +28,13 @@
       },
       "VIXCLS": {
         "label": "VIX",
-        "value": 24.61,
+        "value": 25.4,
         "unit": "",
         "note": "last close",
-        "changePct": 5.85,
+        "changePct": 3.21,
         "fiftyTwoWeekHigh": 35.89,
         "fiftyTwoWeekLow": 13.47,
-        "asOf": "2026-12-14",
+        "asOf": "2026-12-15",
         "source": "FRED VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
       },
