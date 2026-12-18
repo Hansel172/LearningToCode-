@@ -1,40 +1,40 @@
 {
   "live": {
-    "updated": "2026-12-18T01:29:57+00:00",
+    "updated": "2026-12-18T16:46:50+00:00",
     "market": {
       "SP500": {
         "label": "S&P 500",
-        "value": 6974.08,
+        "value": 7196.6,
         "unit": "",
         "note": "last close",
-        "changePct": 1.17,
+        "changePct": 3.19,
         "fiftyTwoWeekHigh": 7818.93,
         "fiftyTwoWeekLow": 6343.72,
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "source": "FRED SP500",
         "sourceUrl": "https://fred.stlouisfed.org/series/SP500"
       },
       "NASDAQCOM": {
         "label": "Nasdaq",
-        "value": 23448.5,
+        "value": 24420.18,
         "unit": "",
         "note": "last close",
-        "changePct": 1.48,
+        "changePct": 4.14,
         "fiftyTwoWeekHigh": 27599.89,
         "fiftyTwoWeekLow": 20794.64,
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "source": "FRED NASDAQCOM",
         "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQCOM"
       },
       "VIXCLS": {
         "label": "VIX",
-        "value": 23.77,
+        "value": 20.38,
         "unit": "",
         "note": "last close",
-        "changePct": -6.42,
+        "changePct": -14.26,
         "fiftyTwoWeekHigh": 35.89,
         "fiftyTwoWeekLow": 13.47,
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "source": "FRED VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
       },
