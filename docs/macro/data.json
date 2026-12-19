@@ -1,6 +1,6 @@
 {
   "live": {
-    "updated": "2026-12-18T21:09:45+00:00",
+    "updated": "2026-12-19T01:16:55+00:00",
     "market": {
       "SP500": {
         "label": "S&P 500",
@@ -14,18 +14,6 @@
         "source": "FRED SP500",
         "sourceUrl": "https://fred.stlouisfed.org/series/SP500"
       },
-      "NASDAQCOM": {
-        "label": "Nasdaq",
-        "value": 24420.18,
-        "unit": "",
-        "note": "last close",
-        "changePct": 4.14,
-        "fiftyTwoWeekHigh": 27599.89,
-        "fiftyTwoWeekLow": 20794.64,
-        "asOf": "2026-12-17",
-        "source": "FRED NASDAQCOM",
-        "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQCOM"
-      },
       "VIXCLS": {
         "label": "VIX",
         "value": 20.38,
@@ -37,42 +25,18 @@
         "asOf": "2026-12-17",
         "source": "FRED VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
-      },
-      "DCOILWTICO": {
-        "label": "WTI Crude",
-        "value": 77.73,
-        "unit": "",
-        "note": "last close",
-        "changePct": -1.84,
-        "fiftyTwoWeekHigh": 114.58,
-        "fiftyTwoWeekLow": 55.44,
-        "asOf": "2026-12-15",
-        "source": "FRED DCOILWTICO",
-        "sourceUrl": "https://fred.stlouisfed.org/series/DCOILWTICO"
       }
     },
     "macro": {
-      "DFF": {
-        "label": "Fed funds rate",
-        "value": 4.14,
-        "unit": "%",
-        "note": "last close",
-        "changePct": 0.0,
-        "fiftyTwoWeekHigh": 4.14,
-        "fiftyTwoWeekLow": 3.62,
-        "asOf": "2026-12-16",
-        "source": "FRED DFF",
-        "sourceUrl": "https://fred.stlouisfed.org/series/DFF"
-      },
       "DGS10": {
         "label": "10-year Treasury",
-        "value": 4.9,
+        "value": 4.99,
         "unit": "%",
         "note": "last close",
-        "changePct": 1.24,
+        "changePct": 1.84,
         "fiftyTwoWeekHigh": 5.31,
         "fiftyTwoWeekLow": 3.97,
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "source": "FRED DGS10",
         "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
       },
@@ -95,21 +59,14 @@
         "asOf": "2026-11-01",
         "source": "FRED PPIACO",
         "sourceUrl": "https://fred.stlouisfed.org/series/PPIACO"
-      },
-      "T10Y2Y": {
-        "label": "10Y-2Y spread",
-        "value": 0.18,
-        "unit": "pp",
-        "note": "last close",
-        "changePct": null,
-        "fiftyTwoWeekHigh": 0.74,
-        "fiftyTwoWeekLow": 0.14,
-        "asOf": "2026-12-17",
-        "source": "FRED T10Y2Y",
-        "sourceUrl": "https://fred.stlouisfed.org/series/T10Y2Y"
       }
     },
-    "errors": []
+    "errors": [
+      "NASDAQCOM: Client error '403 Forbidden' for url 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "DCOILWTICO: Client error '403 Forbidden' for url 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "DFF: Client error '403 Forbidden' for url 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "T10Y2Y: Client error '403 Forbidden' for url 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    ]
   },
   "themes": {
     "updated": "2026-10-17",
