@@ -1,28 +1,16 @@
 {
   "live": {
-    "updated": "2026-12-19T01:16:55+00:00",
+    "updated": "2026-12-21T20:14:33+00:00",
     "market": {
-      "SP500": {
-        "label": "S&P 500",
-        "value": 7196.6,
-        "unit": "",
-        "note": "last close",
-        "changePct": 3.19,
-        "fiftyTwoWeekHigh": 7818.93,
-        "fiftyTwoWeekLow": 6343.72,
-        "asOf": "2026-12-17",
-        "source": "FRED SP500",
-        "sourceUrl": "https://fred.stlouisfed.org/series/SP500"
-      },
       "VIXCLS": {
         "label": "VIX",
-        "value": 20.38,
+        "value": 17.39,
         "unit": "",
         "note": "last close",
-        "changePct": -14.26,
+        "changePct": -14.67,
         "fiftyTwoWeekHigh": 35.89,
         "fiftyTwoWeekLow": 13.47,
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "source": "FRED VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
       }
@@ -49,22 +37,14 @@
         "asOf": "2026-11-01",
         "source": "FRED CPIAUCSL",
         "sourceUrl": "https://fred.stlouisfed.org/series/CPIAUCSL"
-      },
-      "PPIACO": {
-        "label": "PPI",
-        "value": 11.06,
-        "unit": "%",
-        "note": "year over year",
-        "changePct": null,
-        "asOf": "2026-11-01",
-        "source": "FRED PPIACO",
-        "sourceUrl": "https://fred.stlouisfed.org/series/PPIACO"
       }
     },
     "errors": [
+      "SP500: Client error '403 Forbidden' for url 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
       "NASDAQCOM: Client error '403 Forbidden' for url 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
       "DCOILWTICO: Client error '403 Forbidden' for url 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
       "DFF: Client error '403 Forbidden' for url 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "PPIACO: Client error '403 Forbidden' for url 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPIACO'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
       "T10Y2Y: Client error '403 Forbidden' for url 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     ]
   },
@@ -476,20 +456,20 @@
   },
   "pending_deals": [
     {
-      "ticker": "MSFT",
-      "headline": "Microsoft's 60,000-employee buyout: Only 3,000-4,800 may leave as deadline approaches",
-      "url": "https://www.livemint.com/companies/news/microsofts-60-000-employee-buyout-only-3-000-4-800-may-leave-as-deadline-approaches-11796958515111.html",
-      "source": "Livemint",
-      "publishedAt": "2026-12-11T03:28:12Z",
-      "detectedAt": "2026-12-12T04:11:42+00:00"
-    },
-    {
       "ticker": "NVDA",
       "headline": "Nvidia acquires 14.04% stake in L&T subsidiary LTN Compute for \u20b9218.6 crore to boost AI infrastructure in India",
       "url": "https://www.livemint.com/companies/nvidia-acquires-14-04-stake-in-l-t-subsidiary-ltn-compute-for-rs-218-6-crore-to-boost-ai-infra-in-india-11797303324414.html",
       "source": "Livemint",
       "publishedAt": "2026-12-15T03:08:12Z",
       "detectedAt": "2026-12-16T05:02:27+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Nvidia teams up with Sheba Medical Center to build health AI lab in Sderot",
+      "url": "https://www.disclose.tv/id/rclhbwafva/",
+      "source": "Disclose.tv",
+      "publishedAt": "2026-12-20T20:08:30Z",
+      "detectedAt": "2026-12-21T20:14:34+00:00"
     }
   ]
 }
