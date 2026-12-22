@@ -1,40 +1,40 @@
 {
   "live": {
-    "updated": "2026-12-22T03:19:20+00:00",
+    "updated": "2026-12-22T17:57:52+00:00",
     "market": {
       "SP500": {
         "label": "S&P 500",
-        "value": 7301.33,
+        "value": 7349.16,
         "unit": "",
         "note": "last close",
-        "changePct": 1.46,
+        "changePct": 0.66,
         "fiftyTwoWeekHigh": 7818.93,
         "fiftyTwoWeekLow": 6343.72,
-        "asOf": "2026-12-18",
+        "asOf": "2026-12-21",
         "source": "FRED SP500",
         "sourceUrl": "https://fred.stlouisfed.org/series/SP500"
       },
       "NASDAQCOM": {
         "label": "Nasdaq",
-        "value": 24888.18,
+        "value": 25017.28,
         "unit": "",
         "note": "last close",
-        "changePct": 1.92,
+        "changePct": 0.52,
         "fiftyTwoWeekHigh": 27599.89,
         "fiftyTwoWeekLow": 20794.64,
-        "asOf": "2026-12-18",
+        "asOf": "2026-12-21",
         "source": "FRED NASDAQCOM",
         "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQCOM"
       },
       "VIXCLS": {
         "label": "VIX",
-        "value": 17.39,
+        "value": 17.0,
         "unit": "",
         "note": "last close",
-        "changePct": -14.67,
+        "changePct": -2.24,
         "fiftyTwoWeekHigh": 35.89,
         "fiftyTwoWeekLow": 13.47,
-        "asOf": "2026-12-18",
+        "asOf": "2026-12-21",
         "source": "FRED VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
       },
@@ -533,6 +533,14 @@
       "source": "Disclose.tv",
       "publishedAt": "2026-12-20T20:08:30Z",
       "detectedAt": "2026-12-21T20:14:34+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "Warren urges DoJ to probe Nvidia's Hugging Face deal",
+      "url": "https://biztoc.com/x/7ec0b136d3383467",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-21T17:10:11Z",
+      "detectedAt": "2026-12-22T17:57:52+00:00"
     }
   ]
 }
