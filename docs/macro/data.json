@@ -1,6 +1,6 @@
 {
   "live": {
-    "updated": "2026-12-25T02:32:01+00:00",
+    "updated": "2026-12-25T17:42:48+00:00",
     "market": {
       "SP500": {
         "label": "S&P 500",
@@ -16,13 +16,13 @@
       },
       "NASDAQCOM": {
         "label": "Nasdaq",
-        "value": 25028.96,
+        "value": 25187.15,
         "unit": "",
         "note": "last close",
-        "changePct": 1.14,
+        "changePct": 0.63,
         "fiftyTwoWeekHigh": 27599.89,
         "fiftyTwoWeekLow": 20794.64,
-        "asOf": "2026-12-23",
+        "asOf": "2026-12-24",
         "source": "FRED NASDAQCOM",
         "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQCOM"
       },
