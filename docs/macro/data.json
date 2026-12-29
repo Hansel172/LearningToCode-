@@ -1,40 +1,40 @@
 {
   "live": {
-    "updated": "2026-12-29T04:13:04+00:00",
+    "updated": "2026-12-29T18:48:48+00:00",
     "market": {
       "SP500": {
         "label": "S&P 500",
-        "value": 7430.93,
+        "value": 7418.97,
         "unit": "",
         "note": "last close",
-        "changePct": 0.71,
+        "changePct": -0.16,
         "fiftyTwoWeekHigh": 7818.93,
         "fiftyTwoWeekLow": 6343.72,
-        "asOf": "2026-12-24",
+        "asOf": "2026-12-28",
         "source": "FRED SP500",
         "sourceUrl": "https://fred.stlouisfed.org/series/SP500"
       },
       "NASDAQCOM": {
         "label": "Nasdaq",
-        "value": 25187.15,
+        "value": 25090.63,
         "unit": "",
         "note": "last close",
-        "changePct": 0.63,
+        "changePct": -0.38,
         "fiftyTwoWeekHigh": 27599.89,
         "fiftyTwoWeekLow": 20794.64,
-        "asOf": "2026-12-24",
+        "asOf": "2026-12-28",
         "source": "FRED NASDAQCOM",
         "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQCOM"
       },
       "VIXCLS": {
         "label": "VIX",
-        "value": 14.82,
+        "value": 15.43,
         "unit": "",
         "note": "last close",
-        "changePct": -5.48,
+        "changePct": 4.12,
         "fiftyTwoWeekHigh": 35.89,
-        "fiftyTwoWeekLow": 13.47,
-        "asOf": "2026-12-24",
+        "fiftyTwoWeekLow": 14.2,
+        "asOf": "2026-12-28",
         "source": "FRED VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
       },
@@ -518,14 +518,6 @@
     ]
   },
   "pending_deals": [
-    {
-      "ticker": "NVDA",
-      "headline": "Warren urges DoJ to probe Nvidia's Hugging Face deal",
-      "url": "https://biztoc.com/x/7ec0b136d3383467",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-21T17:10:11Z",
-      "detectedAt": "2026-12-22T17:57:52+00:00"
-    },
     {
       "ticker": "AAPL",
       "headline": "MBW 1056: The Scorpion and the Frog - Is This the End of the Vision Pro?",
