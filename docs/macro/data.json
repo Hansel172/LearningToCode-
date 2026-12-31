@@ -1,6 +1,6 @@
 {
   "live": {
-    "updated": "2026-12-31T02:39:16+00:00",
+    "updated": "2026-12-31T18:42:36+00:00",
     "market": {
       "SP500": {
         "label": "S&P 500",
@@ -16,25 +16,25 @@
       },
       "NASDAQCOM": {
         "label": "Nasdaq",
-        "value": 24936.33,
+        "value": 24729.82,
         "unit": "",
         "note": "last close",
-        "changePct": -0.61,
+        "changePct": -0.83,
         "fiftyTwoWeekHigh": 27599.89,
         "fiftyTwoWeekLow": 20794.64,
-        "asOf": "2026-12-29",
+        "asOf": "2026-12-30",
         "source": "FRED NASDAQCOM",
         "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQCOM"
       },
       "VIXCLS": {
         "label": "VIX",
-        "value": 15.55,
+        "value": 16.82,
         "unit": "",
         "note": "last close",
-        "changePct": 0.78,
+        "changePct": 8.17,
         "fiftyTwoWeekHigh": 35.89,
-        "fiftyTwoWeekLow": 14.2,
-        "asOf": "2026-12-29",
+        "fiftyTwoWeekLow": 14.21,
+        "asOf": "2026-12-30",
         "source": "FRED VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS"
       },
@@ -525,6 +525,14 @@
       "source": "Biztoc.com",
       "publishedAt": "2026-12-29T00:13:45Z",
       "detectedAt": "2026-12-30T02:41:07+00:00"
+    },
+    {
+      "ticker": "NVDA",
+      "headline": "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia",
+      "url": "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html",
+      "source": "Livemint",
+      "publishedAt": "2026-12-30T17:53:37Z",
+      "detectedAt": "2026-12-31T18:42:37+00:00"
     }
   ]
 }
